@@ -8,7 +8,8 @@ Simple transformation tweaks to vanilla objects, adds rotation interaction and s
 
 - Tuning Wrench: swaps a vanilla crate with a rotatable crate variant and back, keeping its contents
 - Rotate crates in fine steps using the Tuning Wrench
-- Firewood and aged firewood are displayed as stackable piles inside wrenchable crates
+- Firewood and aged firewood are displayed as stackable piles inside rotatable crates
+- Dry Grass and similar items are shown as a fill level inside rotatable crates, also when the crate is tipped over. Items from other mods using the same display style are supported as well.
 
 ## Crafting
 
@@ -26,6 +27,11 @@ The config file wrenchables-config.json is created on first start. Adjust values
 - FinerStepsMultiplier: rotation step as a fraction of 90 degrees (default value is 0.25 = 22.5 degrees)
 - AmountFullAllowedBlockRotations: full turns allowed before the crate tips onto its side (default value is 1).
 
+## Known Issues
+
+- Some item types look odd or don't show up at all inside rotatable crates, for example Hay Bales.
+- Open vanilla crates may show "?" blocks for items that vanilla would normally display with a closed lid. This is caused by a setting conflict, is purely visual and should not affect gameplay. Rotatable crates are not affected.
+
 ## License
 
 All Rights Reserved, see the LICENSE file for usage permissions.
@@ -33,6 +39,10 @@ All Rights Reserved, see the LICENSE file for usage permissions.
 ---
 
 # [Update-Changelog]:
+
+### Version 1.0.2
+
+- Crates tipped onto their side now show the front of their contents. Items displayed as a flat fill level (e.g. Dry Grass) previously left the open side looking empty.
 
 ### Version 1.0.1
 
